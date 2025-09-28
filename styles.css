@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #fdfbfb, #ebedee);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  transition: background 0.5s ease, color 0.5s ease;
+}
+
+.quiz-container {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+  transition: background 0.4s ease;
+}
+
+.quiz-header {
+  margin-bottom: 20px;
+}
+
+.quiz-header h1 {
+  font-size: 32px;
+  color: #00bcd4;
+  margin-bottom: 10px;
+}
+
+.quiz-header p {
+  font-size: 16px;
+  color: #555;
+}
+
+#theme-toggle {
+  margin-bottom: 20px;
+  padding: 10px 14px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #00bcd4;
+  color: #fff;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+#theme-toggle:hover {
+  background: #0097a7;
+  transform: scale(1.05);
+}
+
+#quiz-box {
+  margin-bottom: 20px;
+}
+
+.question {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.question p {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+#submit-btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  background: #00bcd4;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+#submit-btn:hover {
+  background: #0097a7;
+  transform: scale(1.05);
+}
+
+#result-box {
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 18px;
+  color: #333;
+}
+
+body.dark {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #eee;
+}
+
+body.dark .quiz-container {
+  background: rgba(30, 30, 30, 0.6);
+}
+
+body.dark .quiz-header h1 {
+  color: #4dd0e1;
+}
+
+body.dark .quiz-header p {
+  color: #ccc;
+}
+
+body.dark #theme-toggle,
+body.dark #submit-btn {
+  background: #444;
+  color: #fff;
+}
+
+body.dark input[type="text"] {
+  background: #2c2c2c;
+  color: #eee;
+  border: 1px solid #555;
+}
+
+@media (max-width: 600px) {
+  .quiz-container {
+    padding: 20px;
+  }
+
+  .quiz-header h1 {
+    font-size: 24px;
+  }
+
+  #submit-btn {
+    width: 100%;
+  }
+}
